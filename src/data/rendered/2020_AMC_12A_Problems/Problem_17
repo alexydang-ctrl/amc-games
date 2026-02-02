@@ -1,0 +1,26 @@
+<div class="problem">
+ <p>
+  The vertices of a quadrilateral lie on the graph of
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>ln</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">
+   y=\ln{x}
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mop">ln</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span></span></span></span></span></span>
+  , and the
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">
+   x
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span></span>
+  -coordinates of these vertices are consecutive positive integers. The area of the quadrilateral is
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mfrac><mn>91</mn><mn>90</mn></mfrac></mrow><annotation encoding="application/x-tex">
+   \ln{\frac{91}{90}}
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mop">ln</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">90</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">91</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></span>
+  . What is the
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">
+   x
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span></span>
+  -coordinate of the leftmost vertex?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext></mrow><mn>6</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(B)</mtext><mtext> </mtext></mrow><mn>7</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(C)</mtext><mtext> </mtext></mrow><mn>10</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(D)</mtext><mtext> </mtext></mrow><mn>12</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(E)</mtext><mtext> </mtext></mrow><mn>13</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A) } 6 \qquad \textbf{(B) } 7 \qquad \textbf{(C) } 10 \qquad \textbf{(D) } 12 \qquad \textbf{(E) } 13
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A) </span></span><span class="mord">6</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B) </span></span><span class="mord">7</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C) </span></span><span class="mord">10</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D) </span></span><span class="mord">12</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E) </span></span><span class="mord">13</span></span></span></span></span>
+ </p>
+</div>

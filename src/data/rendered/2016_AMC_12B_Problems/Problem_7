@@ -1,0 +1,46 @@
+<div class="problem">
+ <p>
+  Josh writes the numbers
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mo separator="true">,</mo><mn>3</mn><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><mn>99</mn><mo separator="true">,</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">
+   1,2,3,\dots,99,100
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">99</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">100</span></span></span></span></span>
+  . He marks out
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">
+   1
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span>
+  , skips the next number
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>2</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">
+   (2)
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">2</span><span class="mclose">)</span></span></span></span></span>
+  , marks out
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">
+   3
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span></span>
+  , and continues skipping and marking out the next number to the end of the list. Then he goes back to the start of his list, marks out the first remaining number
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>2</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">
+   (2)
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">2</span><span class="mclose">)</span></span></span></span></span>
+  , skips the next number
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>4</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">
+   (4)
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">4</span><span class="mclose">)</span></span></span></span></span>
+  , marks out
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn></mrow><annotation encoding="application/x-tex">
+   6
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">6</span></span></span></span></span>
+  , skips
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn></mrow><annotation encoding="application/x-tex">
+   8
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span></span>
+  , marks out
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">
+   10
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span></span>
+  , and so on to the end. Josh continues in this manner until only one number remains. What is that number?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext><mn>13</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext> </mtext><mn>32</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext> </mtext><mn>56</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext> </mtext><mn>64</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(E)</mtext><mtext> </mtext><mn>96</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)}\ 13 \qquad \textbf{(B)}\ 32 \qquad \textbf{(C)}\ 56 \qquad \textbf{(D)}\ 64 \qquad \textbf{(E)}\ 96
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace"> </span><span class="mord">13</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace"> </span><span class="mord">32</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace"> </span><span class="mord">56</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace"> </span><span class="mord">64</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mspace"> </span><span class="mord">96</span></span></span></span></span>
+ </p>
+</div>

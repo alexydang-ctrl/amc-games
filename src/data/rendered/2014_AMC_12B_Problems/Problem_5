@@ -1,0 +1,25 @@
+<div class="problem">
+ <p>
+  Doug constructs a square window using
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn></mrow><annotation encoding="application/x-tex">
+   8
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span></span>
+  equal-size panes of glass, as shown. The ratio of the height to width for each pane is
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mtext> </mtext><mo>:</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">
+   5 : 2
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5 </span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span>
+  , and the borders around and between the panes are
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">
+   2
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span>
+  inches wide. In inches, what is the side length of the square window?
+ </p>
+ <p>
+  <img alt="[asy] fill((0,0)--(2,0)--(2,26)--(0,26)--cycle,gray); fill((6,0)--(8,0)--(8,26)--(6,26)--cycle,gray); fill((12,0)--(14,0)--(14,26)--(12,26)--cycle,gray); fill((18,0)--(20,0)--(20,26)--(18,26)--cycle,gray); fill((24,0)--(26,0)--(26,26)--(24,26)--cycle,gray); fill((0,0)--(26,0)--(26,2)--(0,2)--cycle,gray); fill((0,12)--(26,12)--(26,14)--(0,14)--cycle,gray); fill((0,24)--(26,24)--(26,26)--(0,26)--cycle,gray); [/asy]" class="latexcenter" height="252" src="//latex.artofproblemsolving.com/4/a/4/4a4bd527ea5f7e41a6d5541d0fc5b06615b22b69.png" width="252">
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext><mn>26</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext> </mtext><mn>28</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext> </mtext><mn>30</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext> </mtext><mn>32</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(E)</mtext><mtext> </mtext><mn>34</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)}\ 26\qquad\textbf{(B)}\ 28\qquad\textbf{(C)}\ 30\qquad\textbf{(D)}\ 32\qquad\textbf{(E)}\ 34
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace"> </span><span class="mord">26</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace"> </span><span class="mord">28</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace"> </span><span class="mord">30</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace"> </span><span class="mord">32</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mspace"> </span><span class="mord">34</span></span></span></span></span>
+ </p>
+</div>

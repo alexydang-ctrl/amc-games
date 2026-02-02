@@ -1,0 +1,10 @@
+<div class="problem">
+ <p>
+  Jamal wants to save 30 files onto disks, each with 1.44 MB space. 3 of the files take up 0.8 MB, 12 of the files take up 0.7 MB, and the rest take up 0.4 MB. It is not possible to split a file onto 2 different disks. What is the smallest number of disks needed to store all 30 files?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext><mn>12</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext> </mtext><mn>13</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext> </mtext><mn>14</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext> </mtext><mn>15</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(E)</mtext><mn>16</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)}\ 12 \qquad \textbf{(B)}\ 13 \qquad \textbf{(C)}\ 14 \qquad \textbf{(D)}\ 15 \qquad \textbf{(E)} 16
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace"> </span><span class="mord">12</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace"> </span><span class="mord">13</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace"> </span><span class="mord">14</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace"> </span><span class="mord">15</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mord">16</span></span></span></span></span>
+ </p>
+</div>

@@ -1,0 +1,50 @@
+<div class="problem">
+ <p>
+  A ship sails
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">
+   10
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span></span>
+  miles in a straight line from
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">
+   A
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span></span>
+  to
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">
+   B
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span></span>
+  , turns through an angle between
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>45</mn><mo lspace="0em" rspace="0em">∘</mo></msup></mrow><annotation encoding="application/x-tex">
+   45^{\circ}
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6741em;"></span><span class="mord">4</span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span></span>
+  and
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>60</mn><mo lspace="0em" rspace="0em">∘</mo></msup></mrow><annotation encoding="application/x-tex">
+   60^{\circ}
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6741em;"></span><span class="mord">6</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span></span>
+  , and then sails another
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn></mrow><annotation encoding="application/x-tex">
+   20
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span></span>
+  miles to
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">
+   C
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span></span>
+  . Let
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">
+   AC
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span></span>
+  be measured in miles. Which of the following intervals contains
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msup><mi>C</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">
+   AC^2
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord mathnormal">A</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span>
+  ?
+  <img alt='[asy] unitsize(2mm); defaultpen(linewidth(.8pt)+fontsize(10pt)); dotfactor=4;  pair B=(0,0), A=(-10,0), C=20*dir(50);  draw(A--B--C); draw(A--C,linetype("4 4"));  dot(A); dot(B); dot(C); label("$10$",midpoint(A--B),S); label("$20$",midpoint(B--C),SE); label("$A$",A,SW); label("$B$",B,SE); label("$C$",C,NE); [/asy]' class="latexcenter" height="182" src="//latex.artofproblemsolving.com/4/2/b/42be593c3f7699bcb004014182d54b6832e3e173.png" width="255">
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext><mo stretchy="false">[</mo><mn>400</mn><mo separator="true">,</mo><mn>500</mn><mo stretchy="false">]</mo><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext> </mtext><mo stretchy="false">[</mo><mn>500</mn><mo separator="true">,</mo><mn>600</mn><mo stretchy="false">]</mo><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext> </mtext><mo stretchy="false">[</mo><mn>600</mn><mo separator="true">,</mo><mn>700</mn><mo stretchy="false">]</mo><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext> </mtext><mo stretchy="false">[</mo><mn>700</mn><mo separator="true">,</mo><mn>800</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)}\ [400,500] \qquad \textbf{(B)}\ [500,600] \qquad \textbf{(C)}\ [600,700] \qquad \textbf{(D)}\ [700,800]
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace"> </span><span class="mopen">[</span><span class="mord">400</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">500</span><span class="mclose">]</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace"> </span><span class="mopen">[</span><span class="mord">500</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">600</span><span class="mclose">]</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace"> </span><span class="mopen">[</span><span class="mord">600</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">700</span><span class="mclose">]</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace"> </span><span class="mopen">[</span><span class="mord">700</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">800</span><span class="mclose">]</span></span></span></span></span>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(E)</mtext><mtext> </mtext><mo stretchy="false">[</mo><mn>800</mn><mo separator="true">,</mo><mn>900</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">
+   \textbf{(E)}\ [800,900]
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mspace"> </span><span class="mopen">[</span><span class="mord">800</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">900</span><span class="mclose">]</span></span></span></span></span>
+ </p>
+</div>

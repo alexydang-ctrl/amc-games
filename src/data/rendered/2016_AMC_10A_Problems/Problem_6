@@ -1,0 +1,26 @@
+<div class="problem">
+ <p>
+  Star lists the whole numbers
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">
+   1
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span>
+  through
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn></mrow><annotation encoding="application/x-tex">
+   30
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">30</span></span></span></span></span>
+  once. Emilio copies Star's numbers, replacing each occurrence of the digit
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">
+   2
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></span>
+  by the digit
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">
+   1
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span>
+  . Star adds her numbers and Emilio adds his numbers. How much larger is Star's sum than Emilio's?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext><mn>13</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext> </mtext><mn>26</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext> </mtext><mn>102</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext> </mtext><mn>103</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(E)</mtext><mtext> </mtext><mn>110</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)}\ 13\qquad\textbf{(B)}\ 26\qquad\textbf{(C)}\ 102\qquad\textbf{(D)}\ 103\qquad\textbf{(E)}\ 110
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace"> </span><span class="mord">13</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace"> </span><span class="mord">26</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace"> </span><span class="mord">102</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace"> </span><span class="mord">103</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mspace"> </span><span class="mord">110</span></span></span></span></span>
+ </p>
+</div>

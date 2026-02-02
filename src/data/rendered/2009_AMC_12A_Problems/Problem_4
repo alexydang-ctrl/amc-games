@@ -1,0 +1,14 @@
+<div class="problem">
+ <p>
+  Four coins are picked out of a piggy bank that contains a collection of pennies, nickels, dimes, and quarters. Which of the following could
+  <em>
+   not
+  </em>
+  be the total value of the four coins, in cents?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext><mn>15</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext> </mtext><mn>25</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext> </mtext><mn>35</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext> </mtext><mn>45</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(E)</mtext><mtext> </mtext><mn>55</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)}\ 15 \qquad \textbf{(B)}\ 25 \qquad \textbf{(C)}\ 35 \qquad \textbf{(D)}\ 45 \qquad \textbf{(E)}\ 55
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace"> </span><span class="mord">15</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace"> </span><span class="mord">25</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace"> </span><span class="mord">35</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace"> </span><span class="mord">45</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mspace"> </span><span class="mord">55</span></span></span></span></span>
+ </p>
+</div>

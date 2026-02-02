@@ -1,0 +1,46 @@
+<div class="problem">
+ <p>
+  Heather compares the price of a new computer at two different stores. Store
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">
+   A
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span></span>
+  offers
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">
+   15\%
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">15%</span></span></span></span></span>
+  off the sticker price followed by a
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 7: 
+   \$$̲90
+  " style="color:#cc0000">
+   \$$90
+  </span></span>
+  rebate, and store
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">
+   B
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span></span>
+  offers
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">
+   25\%
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">25%</span></span></span></span></span>
+  off the same sticker price with no rebate. Heather saves
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 7: 
+   \$$̲15
+  " style="color:#cc0000">
+   \$$15
+  </span></span>
+  by buying the computer at store
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">
+   A
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span></span>
+  instead of store
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">
+   B
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span></span>
+  . What is the sticker price of the computer, in dollars?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">A</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>750</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">B</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>900</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">C</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>1000</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">D</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>1050</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">E</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>1500</mn></mrow><annotation encoding="application/x-tex">
+   \mathrm{(A)}\ 750\qquad\mathrm{(B)}\ 900\qquad\mathrm{(C)}\ 1000\qquad\mathrm{(D)}\ 1050\qquad\mathrm{(E)}\ 1500
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">A</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">750</span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">B</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">900</span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">C</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">1000</span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">D</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">1050</span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">E</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">1500</span></span></span></span></span>
+ </p>
+</div>

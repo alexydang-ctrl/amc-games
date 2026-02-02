@@ -1,0 +1,10 @@
+<div class="problem">
+ <p>
+  A set of tiles numbered 1 through 100 is modified repeatedly by the following operation: remove all tiles numbered with a perfect square, and renumber the remaining tiles consecutively starting with 1. How many times must the operation be performed to reduce the number of tiles in the set to one?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) </mtext><mn>10</mn><mspace width="2em"></mspace><mtext>(B) </mtext><mn>11</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>18</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>19</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>20</mn></mrow><annotation encoding="application/x-tex">
+   \text{(A)}\ 10 \qquad \text{(B)}\ 11 \qquad \text{(C)}\ 18 \qquad \text{(D)}\ 19 \qquad \text{(E)}\ 20
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A)</span></span><span class="mspace"> </span><span class="mord">10</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B)</span></span><span class="mspace"> </span><span class="mord">11</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C)</span></span><span class="mspace"> </span><span class="mord">18</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D)</span></span><span class="mspace"> </span><span class="mord">19</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E)</span></span><span class="mspace"> </span><span class="mord">20</span></span></span></span></span>
+ </p>
+</div>

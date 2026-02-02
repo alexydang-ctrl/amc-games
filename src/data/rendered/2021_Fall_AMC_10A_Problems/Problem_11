@@ -1,0 +1,18 @@
+<div class="problem">
+ <p>
+  Emily sees a ship traveling at a constant speed along a straight section of a river. She walks parallel to the riverbank at a uniform rate faster than the ship. She counts
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>210</mn></mrow><annotation encoding="application/x-tex">
+   210
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">210</span></span></span></span></span>
+  equal steps walking from the back of the ship to the front. Walking in the opposite direction, she counts
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>42</mn></mrow><annotation encoding="application/x-tex">
+   42
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">42</span></span></span></span></span>
+  steps of the same size from the front of the ship to the back. In terms of Emily's equal steps, what is the length of the ship?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext></mrow><mn>70</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(B)</mtext><mtext> </mtext></mrow><mn>84</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(C)</mtext><mtext> </mtext></mrow><mn>98</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(D)</mtext><mtext> </mtext></mrow><mn>105</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(E)</mtext><mtext> </mtext></mrow><mn>126</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A) }70\qquad\textbf{(B) }84\qquad\textbf{(C) }98\qquad\textbf{(D) }105\qquad\textbf{(E) }126
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A) </span></span><span class="mord">70</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B) </span></span><span class="mord">84</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C) </span></span><span class="mord">98</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D) </span></span><span class="mord">105</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E) </span></span><span class="mord">126</span></span></span></span></span>
+ </p>
+</div>

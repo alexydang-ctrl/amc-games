@@ -1,0 +1,17 @@
+<div class="problem">
+ <p>
+  Three cubes are each formed from the pattern shown. They are then stacked on a table one on top of another so that the
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>13</mn></mrow><annotation encoding="application/x-tex">
+   13
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">13</span></span></span></span></span>
+  visible numbers have the greatest possible sum. What is that sum?
+ </p>
+ <p>
+  <img alt='[asy] unitsize(.8cm);  pen p = linewidth(1); draw(shift(-2,0)*unitsquare,p); label("1",(-1.5,0.5)); draw(shift(-1,0)*unitsquare,p); label("2",(-0.5,0.5)); draw(unitsquare,p); label("32",(0.5,0.5)); draw(shift(1,0)*unitsquare,p); label("16",(1.5,0.5)); draw(shift(0,1)*unitsquare,p); label("4",(0.5,1.5)); draw(shift(0,-1)*unitsquare,p); label("8",(0.5,-0.5)); [/asy]' class="latexcenter" height="118" src="//latex.artofproblemsolving.com/a/3/2/a32f7c9839807c1cb204fd5a2f87f33747244a18.png" width="155">
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">A</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>154</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">B</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>159</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">C</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>164</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">D</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>167</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">E</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>189</mn></mrow><annotation encoding="application/x-tex">
+   \mathrm{(A)}\ 154\qquad\mathrm{(B)}\ 159\qquad\mathrm{(C)}\ 164\qquad\mathrm{(D)}\ 167\qquad\mathrm{(E)}\ 189
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">A</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">154</span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">B</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">159</span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">C</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">164</span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">D</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">167</span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">E</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord">189</span></span></span></span></span>
+ </p>
+</div>

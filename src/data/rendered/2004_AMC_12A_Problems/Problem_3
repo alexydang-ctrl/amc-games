@@ -1,0 +1,18 @@
+<div class="problem">
+ <p>
+  For how many ordered pairs of positive integers
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">
+   (x,y)
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span></span>
+  is
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">
+   x + 2y = 100
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">100</span></span></span></span></span>
+  ?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A)</mtext><mn>33</mn><mspace width="2em"></mspace><mtext>(B)</mtext><mn>49</mn><mspace width="2em"></mspace><mtext>(C)</mtext><mn>50</mn><mspace width="2em"></mspace><mtext>(D)</mtext><mn>99</mn><mspace width="2em"></mspace><mtext>(E)</mtext><mn>100</mn></mrow><annotation encoding="application/x-tex">
+   \text {(A)} 33 \qquad \text {(B)} 49 \qquad \text {(C)} 50 \qquad \text {(D)} 99 \qquad \text {(E)}100
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A)</span></span><span class="mord">33</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B)</span></span><span class="mord">49</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C)</span></span><span class="mord">50</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D)</span></span><span class="mord">99</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E)</span></span><span class="mord">100</span></span></span></span></span>
+ </p>
+</div>

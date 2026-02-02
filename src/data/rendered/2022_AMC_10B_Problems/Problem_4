@@ -1,0 +1,43 @@
+<div class="problem">
+ <p>
+  A donkey suffers an attack of hiccups and the first hiccup happens at
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>:</mo><mn>00</mn></mrow><annotation encoding="application/x-tex">
+   4:00
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">00</span></span></span></span></span>
+  one afternoon. Suppose that
+the donkey hiccups regularly every
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn></mrow><annotation encoding="application/x-tex">
+   5
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span></span>
+  seconds. At what time does the donkey’s
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>700</mn></mrow><annotation encoding="application/x-tex">
+   700
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">700</span></span></span></span></span>
+  th hiccup occur?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext></mrow><mn>15</mn><mtext> seconds after </mtext><mn>4</mn><mo>:</mo><mn>58</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A) }15 \text{ seconds after } 4:58
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A) </span></span><span class="mord">15</span><span class="mord text"><span class="mord"> seconds after </span></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">58</span></span></span></span></span>
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="bold">(B)</mtext><mtext> </mtext></mrow><mn>20</mn><mtext> seconds after </mtext><mn>4</mn><mo>:</mo><mn>58</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(B) }20 \text{ seconds after } 4:58
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(B) </span></span><span class="mord">20</span><span class="mord text"><span class="mord"> seconds after </span></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">58</span></span></span></span></span>
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="bold">(C)</mtext><mtext> </mtext></mrow><mn>25</mn><mtext> seconds after </mtext><mn>4</mn><mo>:</mo><mn>58</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(C) }25 \text{ seconds after } 4:58
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(C) </span></span><span class="mord">25</span><span class="mord text"><span class="mord"> seconds after </span></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">58</span></span></span></span></span>
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="bold">(D)</mtext><mtext> </mtext></mrow><mn>30</mn><mtext> seconds after </mtext><mn>4</mn><mo>:</mo><mn>58</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(D) }30 \text{ seconds after } 4:58
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(D) </span></span><span class="mord">30</span><span class="mord text"><span class="mord"> seconds after </span></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">58</span></span></span></span></span>
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="bold">(E)</mtext><mtext> </mtext></mrow><mn>35</mn><mtext> seconds after </mtext><mn>4</mn><mo>:</mo><mn>58</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(E) }35 \text{ seconds after } 4:58
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(E) </span></span><span class="mord">35</span><span class="mord text"><span class="mord"> seconds after </span></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">58</span></span></span></span></span>
+ </p>
+</div>

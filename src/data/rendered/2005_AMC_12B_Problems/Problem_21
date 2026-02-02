@@ -1,0 +1,38 @@
+<div class="problem">
+ <p>
+  A positive integer
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">
+   n
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span>
+  has
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn></mrow><annotation encoding="application/x-tex">
+   60
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">60</span></span></span></span></span>
+  divisors and
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">
+   7n
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">7</span><span class="mord mathnormal">n</span></span></span></span></span>
+  has
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn></mrow><annotation encoding="application/x-tex">
+   80
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">80</span></span></span></span></span>
+  divisors.  What is the greatest integer
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">
+   k
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span>
+  such that
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>7</mn><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">
+   7^k
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8491em;"></span><span class="mord"><span class="mord">7</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.03148em;">k</span></span></span></span></span></span></span></span></span></span></span></span>
+  divides
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">
+   n
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span>
+  ?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">A</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>0</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">B</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>1</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">C</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>2</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">D</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>3</mn><mspace width="2em"></mspace><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">E</mi><mo stretchy="false">)</mo></mrow><mtext> </mtext><mn>4</mn></mrow><annotation encoding="application/x-tex">
+   \mathrm{(A)}\ {{{0}}} \qquad \mathrm{(B)}\ {{{1}}} \qquad \mathrm{(C)}\ {{{2}}} \qquad \mathrm{(D)}\ {{{3}}} \qquad \mathrm{(E)}\ {{{4}}}
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">A</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord"><span class="mord"><span class="mord"><span class="mord">0</span></span></span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">B</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord"><span class="mord"><span class="mord"><span class="mord">1</span></span></span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">C</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord"><span class="mord"><span class="mord"><span class="mord">2</span></span></span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">D</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord"><span class="mord"><span class="mord"><span class="mord">3</span></span></span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord"><span class="mopen">(</span><span class="mord mathrm">E</span><span class="mclose">)</span></span><span class="mspace"> </span><span class="mord"><span class="mord"><span class="mord"><span class="mord">4</span></span></span></span></span></span></span></span>
+ </p>
+</div>

@@ -1,0 +1,22 @@
+<div class="problem">
+ <p>
+  Suppose that
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">
+   a
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span></span>
+  and
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">
+   b
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></span>
+  are digits, not both nine and not both zero, and the repeating decimal
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.</mn><mover accent="true"><mrow><mi>a</mi><mi>b</mi></mrow><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">
+   0.\overline{ab}
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8944em;"></span><span class="mord">0.</span><span class="mord overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">ab</span></span></span><span style="top:-3.8144em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span></span>
+  is expressed as a fraction in lowest terms. How many different denominators are possible?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) </mtext><mn>3</mn><mspace width="2em"></mspace><mtext>(B) </mtext><mn>4</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>5</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>8</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>9</mn></mrow><annotation encoding="application/x-tex">
+   \text{(A) }3 \qquad \text{(B) }4 \qquad \text{(C) }5 \qquad \text{(D) }8 \qquad \text{(E) }9
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A) </span></span><span class="mord">3</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B) </span></span><span class="mord">4</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C) </span></span><span class="mord">5</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D) </span></span><span class="mord">8</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E) </span></span><span class="mord">9</span></span></span></span></span>
+ </p>
+</div>

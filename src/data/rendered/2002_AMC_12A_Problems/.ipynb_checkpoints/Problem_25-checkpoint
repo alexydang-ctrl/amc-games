@@ -1,0 +1,28 @@
+<div class="problem">
+ <p>
+  The nonzero coefficients of a polynomial
+  <span class="latex-container">
+   P
+  </span>
+  with real coefficients are all replaced by their mean to form a polynomial
+  <span class="latex-container">
+   Q
+  </span>
+  . Which of the following could be a graph of
+  <span class="latex-container">
+   y = P(x)
+  </span>
+  and
+  <span class="latex-container">
+   y = Q(x)
+  </span>
+  over the interval
+  <span class="latex-container">
+   -4\leq x \leq 4
+  </span>
+  ?
+ </p>
+ <p>
+  <img alt="2002AMC12A25.png" height="286" src="https://wiki-images.artofproblemsolving.com//4/40/2002AMC12A25.png" width="648"/>
+ </p>
+</div>

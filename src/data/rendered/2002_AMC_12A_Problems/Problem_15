@@ -1,0 +1,10 @@
+<div class="problem">
+ <p>
+  The mean, median, unique mode, and range of a collection of eight integers are all equal to 8. The largest integer that can be an element of this collection is
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) </mtext><mn>11</mn><mspace width="2em"></mspace><mtext>(B) </mtext><mn>12</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>13</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>14</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>15</mn></mrow><annotation encoding="application/x-tex">
+   \text{(A) }11 \qquad \text{(B) }12 \qquad \text{(C) }13 \qquad \text{(D) }14 \qquad \text{(E) }15
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A) </span></span><span class="mord">11</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B) </span></span><span class="mord">12</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C) </span></span><span class="mord">13</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D) </span></span><span class="mord">14</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E) </span></span><span class="mord">15</span></span></span></span></span>
+ </p>
+</div>

@@ -1,0 +1,33 @@
+<div class="problem">
+ <p>
+  Let
+  <span class="latex-container">
+   \mathcal K
+  </span>
+  be the kite formed by joining two right triangles with legs
+  <span class="latex-container">
+   1
+  </span>
+  and
+  <span class="latex-container">
+   \sqrt3
+  </span>
+  along a common hypotenuse. Eight copies of
+  <span class="latex-container">
+   \mathcal K
+  </span>
+  are used to form the polygon shown below. What is the area of triangle
+  <span class="latex-container">
+   \Delta ABC
+  </span>
+  ?
+ </p>
+ <p>
+  <img alt="Asset-ddfea426a1acee64ea44467d8aa8797a.png" height="199" src="https://wiki-images.artofproblemsolving.com//e/e6/Asset-ddfea426a1acee64ea44467d8aa8797a.png" width="513"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A) }2+3\sqrt3\qquad\textbf{(B) }\dfrac92\sqrt3\qquad\textbf{(C) }\dfrac{10+8\sqrt3}{3}\qquad\textbf{(D) }8\qquad\textbf{(E) }5\sqrt3
+  </span>
+ </p>
+</div>

@@ -1,0 +1,25 @@
+<div class="problem">
+ <p>
+  Carlos went to a sports store to buy running shoes. Running shoes were on sale, with prices reduced by
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">
+   20\%
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">20%</span></span></span></span></span>
+  on every pair of shoes. Carlos also knew that he had to pay a
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.5</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">
+   7.5\%
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">7.5%</span></span></span></span></span>
+  sales tax on the discounted price. He had
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 7: 
+   \$$̲43
+  " style="color:#cc0000">
+   \$$43
+  </span></span>
+  dollars. What is the original (before discount) price of the most expensive shoes he could afford to buy?
+ </p>
+ <p>
+  <br>
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 20: …\textbf{(A) }\$$̲46\qquad\textbf…" style="color:#cc0000">
+   \textbf{(A) }\$$46\qquad\textbf{(B) }\$$50\qquad\textbf{(C) }\$$48\qquad\textbf{(D) }\$$47\qquad\textbf{(E) }\$$49
+  </span></span>
+ </p>
+</div>

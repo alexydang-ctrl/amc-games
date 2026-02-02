@@ -1,0 +1,10 @@
+<div class="problem">
+ <p>
+  Henry's Hamburger Haven offers its hamburgers with the following condiments: ketchup, mustard, mayonnaise, tomato, lettuce, pickles, cheese, and onions.  A customer can choose one, two,or three meat patties and any collection of condiments.  How many different kinds of hamburgers can be ordered?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A)  </mtext><mn>24</mn><mspace width="2em"></mspace><mtext>(B)  </mtext><mn>256</mn><mspace width="2em"></mspace><mtext>(C)  </mtext><mn>768</mn><mspace width="2em"></mspace><mtext>(D)  </mtext><mn>40</mn><mo separator="true">,</mo><mn>320</mn><mspace width="2em"></mspace><mtext>(E)  </mtext><mn>120</mn><mo separator="true">,</mo><mn>960</mn></mrow><annotation encoding="application/x-tex">
+   \text{(A) \ } 24 \qquad \text{(B) \ } 256 \qquad \text{(C) \ } 768 \qquad \text{(D) \ } 40,320 \qquad \text{(E) \ } 120,960
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A)  </span></span><span class="mord">24</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B)  </span></span><span class="mord">256</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C)  </span></span><span class="mord">768</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D)  </span></span><span class="mord">40</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">320</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E)  </span></span><span class="mord">120</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">960</span></span></span></span></span>
+ </p>
+</div>

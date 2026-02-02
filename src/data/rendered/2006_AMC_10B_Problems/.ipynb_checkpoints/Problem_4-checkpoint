@@ -1,0 +1,21 @@
+<div class="problem">
+ <p>
+  Circles of diameter
+  <span class="latex-container">
+   1
+  </span>
+  inch and
+  <span class="latex-container">
+   3
+  </span>
+  inches have the same center. The smaller circle is painted red, and the portion outside the smaller circle and inside the larger circle is painted blue. What is the ratio of the blue-painted area to the red-painted area?
+ </p>
+ <p>
+  <img class="latexcenter" alt="2006amc10b04.gif" height="80" src="https://wiki-images.artofproblemsolving.com//4/4a/2006amc10b04.gif" width="80"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A) } 2\qquad \textbf{(B) } 3\qquad \textbf{(C) } 6\qquad \textbf{(D) } 8\qquad \textbf{(E) } 9
+  </span>
+ </p>
+</div>

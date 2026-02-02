@@ -1,0 +1,14 @@
+<div class="problem">
+ <p>
+  A set of three points is randomly chosen from the grid shown. Each three point set has the same probability of being chosen. What is the probability that the points lie on the same straight line?
+ </p>
+  <img class="latexcenter" alt="AMC10 2004A 4.gif" height="45" src="https://wiki-images.artofproblemsolving.com//d/d9/AMC10_2004A_4.gif" width="40"/>
+ <p>
+  <span class="latex-container">
+   \mathrm{(A) \ } \frac{1}{21} \qquad \mathrm{(B) \ } \frac{1}{14} \qquad \mathrm{(C) \ } \frac{2}{21} \qquad \mathrm{(D) \ } \frac{1}{7} \qquad \mathrm{(E) \ } \frac{2}{7}
+  </span>
+ </p>
+ <p>
+  <br/>
+ </p>
+</div>

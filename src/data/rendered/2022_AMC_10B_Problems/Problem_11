@@ -1,0 +1,35 @@
+<div class="problem">
+ <p>
+  All the high schools in a large school district are involved in a fundraiser selling T-shirts. Which of the choices below is logically equivalent to the statement "No school bigger than Euclid HS sold more T-shirts than Euclid HS"?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(A) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A) </span></span></span></span></span></span>
+  All schools smaller than Euclid HS sold fewer T-shirts than Euclid HS.
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(B)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(B) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(B) </span></span></span></span></span></span>
+  No school that sold more T-shirts than Euclid HS is bigger than Euclid HS.
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(C)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(C) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(C) </span></span></span></span></span></span>
+  All schools bigger than Euclid HS sold fewer T-shirts than Euclid HS.
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(D)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(D) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(D) </span></span></span></span></span></span>
+  All schools that sold fewer T-shirts than Euclid HS are smaller than Euclid HS.
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(E)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(E) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(E) </span></span></span></span></span></span>
+  All schools smaller than Euclid HS sold more T-shirts than Euclid HS.
+ </p>
+</div>

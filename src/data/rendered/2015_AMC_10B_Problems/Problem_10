@@ -1,0 +1,35 @@
+<div class="problem">
+ <p>
+  What are the sign and units digit of the product of all the odd negative integers strictly greater than
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>2015</mn></mrow><annotation encoding="application/x-tex">
+   -2015
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">2015</span></span></span></span></span>
+  ?
+  <br>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(A) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A) </span></span></span></span></span></span>
+  It is a negative number ending with a 1.
+  <br>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(B)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(B) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(B) </span></span></span></span></span></span>
+  It is a positive number ending with a 1.
+  <br>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(C)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(C) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(C) </span></span></span></span></span></span>
+  It is a negative number ending with a 5.
+  <br>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(D)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(D) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(D) </span></span></span></span></span></span>
+  It is a positive number ending with a 5.
+  <br>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(E)</mtext><mtext> </mtext></mrow><annotation encoding="application/x-tex">
+   \textbf{(E) }
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(E) </span></span></span></span></span></span>
+  It is a negative number ending with a 0.
+  <br>
+ </p>
+</div>

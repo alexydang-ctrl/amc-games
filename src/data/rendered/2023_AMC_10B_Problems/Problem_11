@@ -1,0 +1,34 @@
+<div class="problem">
+ <p>
+  Suzanne went to the bank and withdrew
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 7: 
+   \$$̲800
+  " style="color:#cc0000">
+   \$$800
+  </span></span>
+  . The teller gave her this amount using
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 7: 
+   \$$̲20
+  " style="color:#cc0000">
+   \$$20
+  </span></span>
+  bills,
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 7: 
+   \$$̲50
+  " style="color:#cc0000">
+   \$$50
+  </span></span>
+  bills, and
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 7: 
+   \$$̲100
+  " style="color:#cc0000">
+   \$$100
+  </span></span>
+  bills, with at least one of each denomination. How many different collections of bills could Suzanne have received?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext></mrow><mn>45</mn><mspace width="2em"></mspace><mrow><mtext mathvariant="bold">(B)</mtext><mtext> </mtext></mrow><mn>21</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>36</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>28</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>32</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A) } 45 \qquad \textbf{(B) } 21 \qquad \text{(C) } 36 \qquad \text{(D) } 28 \qquad \text{(E) } 32
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A) </span></span><span class="mord">45</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B) </span></span><span class="mord">21</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C) </span></span><span class="mord">36</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D) </span></span><span class="mord">28</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E) </span></span><span class="mord">32</span></span></span></span></span>
+ </p>
+</div>

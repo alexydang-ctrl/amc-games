@@ -1,0 +1,22 @@
+<div class="problem">
+ <p>
+  A wooden cube
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">
+   n
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span>
+  units on a side is painted red on all six faces and then cut into
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">
+   n^3
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span></span>
+  unit cubes. Exactly one-fourth of the total number of faces of the unit cubes are red. What is
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">
+   n
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span>
+  ?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi mathvariant="normal">A</mi><mo stretchy="false">)</mo><mtext> </mtext><mn>3</mn><mspace width="2em"></mspace><mo stretchy="false">(</mo><mi mathvariant="normal">B</mi><mo stretchy="false">)</mo><mtext> </mtext><mn>4</mn><mspace width="2em"></mspace><mo stretchy="false">(</mo><mi mathvariant="normal">C</mi><mo stretchy="false">)</mo><mtext> </mtext><mn>5</mn><mspace width="2em"></mspace><mo stretchy="false">(</mo><mi mathvariant="normal">D</mi><mo stretchy="false">)</mo><mtext> </mtext><mn>6</mn><mspace width="2em"></mspace><mo stretchy="false">(</mo><mi mathvariant="normal">E</mi><mo stretchy="false">)</mo><mtext> </mtext><mn>7</mn></mrow><annotation encoding="application/x-tex">
+   (\mathrm {A}) \ 3 \qquad (\mathrm {B}) \ 4 \qquad (\mathrm {C})\ 5 \qquad (\mathrm {D}) \ 6 \qquad (\mathrm {E})\ 7
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathrm">A</span><span class="mclose">)</span><span class="mspace"> </span><span class="mord">3</span><span class="mspace" style="margin-right:2em;"></span><span class="mopen">(</span><span class="mord mathrm">B</span><span class="mclose">)</span><span class="mspace"> </span><span class="mord">4</span><span class="mspace" style="margin-right:2em;"></span><span class="mopen">(</span><span class="mord mathrm">C</span><span class="mclose">)</span><span class="mspace"> </span><span class="mord">5</span><span class="mspace" style="margin-right:2em;"></span><span class="mopen">(</span><span class="mord mathrm">D</span><span class="mclose">)</span><span class="mspace"> </span><span class="mord">6</span><span class="mspace" style="margin-right:2em;"></span><span class="mopen">(</span><span class="mord mathrm">E</span><span class="mclose">)</span><span class="mspace"> </span><span class="mord">7</span></span></span></span></span>
+ </p>
+</div>

@@ -1,0 +1,21 @@
+<div class="problem">
+    <p>
+        The set
+        <span class="latex-container">
+            \{3, 6, 9, 10\}
+        </span>
+        is augmented by a fifth element  
+        <span class="latex-container">
+            n
+        </span>.
+        The median of the resulting set is equal to its mean. What is the sum of all possible values of 
+        <span class="latex-container">
+            n
+        </span>? 
+    </p>
+    <p>
+        <span class="latex-container">
+            \mathrm{(A)}\ 7\qquad \mathrm{(B)}\ 9\qquad \mathrm{(C)}\ 19\qquad \mathrm{(D)}\ 24\qquad \mathrm{(E)}\ 26
+        </span>
+    </p>
+</div>

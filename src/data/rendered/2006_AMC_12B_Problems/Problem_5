@@ -1,0 +1,10 @@
+<div class="problem">
+ <p>
+  John is walking east at a speed of 3 miles per hour, while Bob is also walking east, but at a speed of 5 miles per hour.  If Bob is now 1 mile west of John, how many minutes will it take for Bob to catch up to John?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) </mtext><mn>30</mn><mspace width="2em"></mspace><mtext>(B) </mtext><mn>50</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>60</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>90</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>120</mn></mrow><annotation encoding="application/x-tex">
+   \text {(A) } 30 \qquad \text {(B) } 50 \qquad \text {(C) } 60 \qquad \text {(D) } 90 \qquad \text {(E) } 120
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A) </span></span><span class="mord">30</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B) </span></span><span class="mord">50</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C) </span></span><span class="mord">60</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D) </span></span><span class="mord">90</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E) </span></span><span class="mord">120</span></span></span></span></span>
+ </p>
+</div>

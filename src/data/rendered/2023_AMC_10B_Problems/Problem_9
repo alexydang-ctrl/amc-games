@@ -1,0 +1,26 @@
+<div class="problem">
+ <p>
+  The numbers
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn></mrow><annotation encoding="application/x-tex">
+   16
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">16</span></span></span></span></span>
+  and
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn></mrow><annotation encoding="application/x-tex">
+   25
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">25</span></span></span></span></span>
+  are a pair of consecutive positive squares whose difference is
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn></mrow><annotation encoding="application/x-tex">
+   9
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span></span>
+  . How many pairs of consecutive positive perfect squares have a difference of less than or equal to
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2023</mn></mrow><annotation encoding="application/x-tex">
+   2023
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2023</span></span></span></span></span>
+  ?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) </mtext><mn>674</mn><mspace width="2em"></mspace><mtext>(B) </mtext><mn>1011</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>1010</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>2019</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>2017</mn></mrow><annotation encoding="application/x-tex">
+   \text{(A)}\ 674 \qquad \text{(B)}\ 1011 \qquad \text{(C)}\ 1010 \qquad \text{(D)}\ 2019 \qquad \text{(E)}\ 2017
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A)</span></span><span class="mspace"> </span><span class="mord">674</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B)</span></span><span class="mspace"> </span><span class="mord">1011</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C)</span></span><span class="mspace"> </span><span class="mord">1010</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D)</span></span><span class="mspace"> </span><span class="mord">2019</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E)</span></span><span class="mspace"> </span><span class="mord">2017</span></span></span></span></span>
+ </p>
+</div>

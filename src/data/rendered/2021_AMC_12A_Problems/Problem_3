@@ -1,0 +1,18 @@
+<div class="problem">
+ <p>
+  The sum of two natural numbers is
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>17,402</mn></mrow><annotation encoding="application/x-tex">
+   17{,}402
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">17</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">402</span></span></span></span></span>
+  . One of the two numbers is divisible by
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">
+   10
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span></span>
+  . If the units digit of that number is erased, the other number is obtained. What is the difference of these two numbers?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext><mn>10,272</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext> </mtext><mn>11,700</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext> </mtext><mn>13,362</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext> </mtext><mn>14,238</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(E)</mtext><mtext> </mtext><mn>15,426</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)} ~10{,}272\qquad\textbf{(B)} ~11{,}700\qquad\textbf{(C)} ~13{,}362\qquad\textbf{(D)} ~14{,}238\qquad\textbf{(E)} ~15{,}426
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace nobreak"> </span><span class="mord">10</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">272</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace nobreak"> </span><span class="mord">11</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">700</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace nobreak"> </span><span class="mord">13</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">362</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace nobreak"> </span><span class="mord">14</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">238</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mspace nobreak"> </span><span class="mord">15</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">426</span></span></span></span></span>
+ </p>
+</div>

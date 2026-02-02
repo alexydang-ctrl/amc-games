@@ -1,0 +1,14 @@
+<div class="problem">
+    <p>
+     How many digits are in the base-ten representation of
+     <span class="latex-container">
+      8^5 \cdot 5^{10} \cdot 15^2
+     </span>
+     ?
+    </p>
+    <p>
+     <span class="latex-container">
+      \textbf{(A)}~14\qquad\textbf{(B)}~15\qquad\textbf{(C)}~16\qquad\textbf{(D)}~17\qquad\textbf{(E)}~18
+     </span>
+    </p>
+   </div>

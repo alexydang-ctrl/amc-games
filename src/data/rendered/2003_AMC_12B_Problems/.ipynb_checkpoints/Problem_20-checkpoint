@@ -1,0 +1,21 @@
+<div class="problem">
+ <p>
+  Part of the graph of
+  <span class="latex-container">
+   f(x) = ax^3 + bx^2 + cx + d
+  </span>
+  is shown. What is
+  <span class="latex-container">
+   b
+  </span>
+  ?
+ </p>
+ <p>
+  <img class="latexcenter" alt="2003 12B AMC-20.png" height="161" src="https://wiki-images.artofproblemsolving.com//8/8e/2003_12B_AMC-20.png" width="147"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \mathrm{(A)}\ -4 \qquad\mathrm{(B)}\ -2 \qquad\mathrm{(C)}\ 0 \qquad\mathrm{(D)}\ 2 \qquad\mathrm{(E)}\ 4
+  </span>
+ </p>
+</div>

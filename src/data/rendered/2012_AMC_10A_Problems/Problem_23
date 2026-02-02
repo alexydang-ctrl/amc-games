@@ -1,0 +1,10 @@
+<div class="problem">
+ <p>
+  Adam, Benin, Chiang, Deshawn, Esther, and Fiona have internet accounts.  Some, but not all, of them are internet friends with each other, and none of them has an internet friend outside this group.  Each of them has the same number of internet friends.  In how many different ways can this happen?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) </mtext><mn>60</mn><mspace width="2em"></mspace><mtext>(B) </mtext><mn>170</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>290</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>320</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>660</mn></mrow><annotation encoding="application/x-tex">
+   \text{(A)}\ 60\qquad\text{(B)}\ 170\qquad\text{(C)}\ 290\qquad\text{(D)}\ 320\qquad\text{(E)}\ 660
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A)</span></span><span class="mspace"> </span><span class="mord">60</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B)</span></span><span class="mspace"> </span><span class="mord">170</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C)</span></span><span class="mspace"> </span><span class="mord">290</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D)</span></span><span class="mspace"> </span><span class="mord">320</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E)</span></span><span class="mspace"> </span><span class="mord">660</span></span></span></span></span>
+ </p>
+</div>

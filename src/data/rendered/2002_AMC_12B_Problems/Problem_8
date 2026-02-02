@@ -1,0 +1,22 @@
+<div class="problem">
+ <p>
+  Suppose July of year
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">
+   N
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">N</span></span></span></span></span>
+  has five Mondays. Which of the following must occur five times in the August of year
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">
+   N
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">N</span></span></span></span></span>
+  ? (Note: Both months have
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>31</mn></mrow><annotation encoding="application/x-tex">
+   31
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">31</span></span></span></span></span>
+  days.)
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) Monday</mtext><mspace width="2em"></mspace><mtext>(B) Tuesday</mtext><mspace width="2em"></mspace><mtext>(C) Wednesday</mtext><mspace width="2em"></mspace><mtext>(D) Thursday</mtext><mspace width="2em"></mspace><mtext>(E) Friday</mtext></mrow><annotation encoding="application/x-tex">
+   \textrm{(A)}\ \text{Monday} \qquad \textrm{(B)}\ \text{Tuesday} \qquad \textrm{(C)}\ \text{Wednesday} \qquad \textrm{(D)}\ \text{Thursday} \qquad \textrm{(E)}\ \text{Friday}
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textrm">(A)</span></span><span class="mspace"> </span><span class="mord text"><span class="mord">Monday</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textrm">(B)</span></span><span class="mspace"> </span><span class="mord text"><span class="mord">Tuesday</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textrm">(C)</span></span><span class="mspace"> </span><span class="mord text"><span class="mord">Wednesday</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textrm">(D)</span></span><span class="mspace"> </span><span class="mord text"><span class="mord">Thursday</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textrm">(E)</span></span><span class="mspace"> </span><span class="mord text"><span class="mord">Friday</span></span></span></span></span></span>
+ </p>
+</div>

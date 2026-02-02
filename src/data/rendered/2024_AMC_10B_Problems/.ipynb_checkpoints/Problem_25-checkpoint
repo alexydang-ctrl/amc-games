@@ -1,0 +1,61 @@
+<div class="problem">
+ <p>
+  Each of
+  <span class="latex-container">
+   27
+  </span>
+  bricks (right rectangular prisms) has dimensions
+  <span class="latex-container">
+   a \times b \times c
+  </span>
+  , where
+  <span class="latex-container">
+   a
+  </span>
+  ,
+  <span class="latex-container">
+   b
+  </span>
+  , and
+  <span class="latex-container">
+   c
+  </span>
+  are pairwise relatively prime positive integers. These bricks are arranged to form a
+  <span class="latex-container">
+   3 \times 3 \times 3
+  </span>
+  block, as shown on the left below. A
+  <span class="latex-container">
+   28
+  </span>
+  th brick with the same dimensions is introduced, and these bricks are reconfigured into a
+  <span class="latex-container">
+   2 \times 2 \times 7
+  </span>
+  block, shown on the right. The new block is
+  <span class="latex-container">
+   1
+  </span>
+  unit taller,
+  <span class="latex-container">
+   1
+  </span>
+  unit wider, and
+  <span class="latex-container">
+   1
+  </span>
+  unit deeper than the old one. What is
+  <span class="latex-container">
+   a + b + c
+  </span>
+  ?
+ </p>
+ <p>
+  <img class="latexcenter" alt="AMC10B2024 P25.png" height="273" src="https://wiki-images.artofproblemsolving.com//4/45/AMC10B2024_P25.png" width="522"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A) }88 \qquad \textbf{(B) }89 \qquad \textbf{(C) }90 \qquad \textbf{(D) }91 \qquad \textbf{(E) }92 \qquad
+  </span>
+ </p>
+</div>

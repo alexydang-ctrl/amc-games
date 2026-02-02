@@ -1,0 +1,49 @@
+<div class="problem">
+ <p>
+  In the five-sided star shown, the letters
+  <span class="latex-container">
+   A, B, C, D,
+  </span>
+  and
+  <span class="latex-container">
+   E
+  </span>
+  are replaced by the numbers
+  <span class="latex-container">
+   3, 5, 6, 7,
+  </span>
+  and
+  <span class="latex-container">
+   9
+  </span>
+  , although not necessarily in this order. The sums of the numbers at the ends of the line segments
+  <span class="latex-container">
+   AB
+  </span>
+  ,
+  <span class="latex-container">
+   BC
+  </span>
+  ,
+  <span class="latex-container">
+   CD
+  </span>
+  ,
+  <span class="latex-container">
+   DE
+  </span>
+  , and
+  <span class="latex-container">
+   EA
+  </span>
+  form an arithmetic sequence, although not necessarily in that order. What is the middle term of the arithmetic sequence?
+ </p>
+ <p>
+  <img class="latexcenter" alt="2005amc10a17.gif" height="220" src="https://wiki-images.artofproblemsolving.com//d/da/2005amc10a17.gif" width="220"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A) } 9\qquad \textbf{(B) } 10\qquad \textbf{(C) } 11\qquad \textbf{(D) } 12\qquad \textbf{(E) } 13
+  </span>
+ </p>
+</div>

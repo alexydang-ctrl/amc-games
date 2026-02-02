@@ -1,0 +1,14 @@
+<div class="problem">
+    <p>
+     In the following table, each question mark is to be replaced by "Possible" or "Not
+   Possible" to indicate whether a nonvertical line with the given slope can contain the
+   given number of lattice points (points both of whose coordinates are integers). How
+   many of the 12 entries will be "Possible"?
+    </p>
+    <p>
+     <img class="latexcenter" alt="AMC10B2024 P19.png" height="165" src="https://wiki-images.artofproblemsolving.com//d/d7/AMC10B2024_P19.png" width="927"/>
+    </p>
+    <span class="latex-container">
+        \textbf{(A) } 4 \qquad     \textbf{(B) } 5 \qquad \textbf{(C) } 6    \qquad \textbf{(D) } 7      \qquad \textbf{(E) } 9
+    </span>
+   </div>

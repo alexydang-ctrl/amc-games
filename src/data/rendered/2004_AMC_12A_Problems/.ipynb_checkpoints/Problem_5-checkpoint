@@ -1,0 +1,20 @@
+<div class="problem">
+    <p>
+     The graph of the line
+     <span class="latex-container">
+      y=mx+b
+     </span>
+     is shown. Which of the following is true?
+    </p>
+    <p>
+     <img class="latexcenter" alt="2004 AMC 12A Problem 5.png" height="132" src="https://wiki-images.artofproblemsolving.com//9/9a/2004_AMC_12A_Problem_5.png" width="141"/>
+    </p>
+    <p>
+     <span class="latex-container">
+      \mathrm {(A)}\; mb<-1 \qquad \mathrm {(B)}\; -1 < mb <0 \qquad \mathrm {(C)}\; mb = 0 \qquad \mathrm {(D)}\;
+     </span>
+     <span class="latex-container">
+      0 < mb <1 \qquad \mathrm {(E)}\; mb>1
+     </span>
+    </p>
+   </div>

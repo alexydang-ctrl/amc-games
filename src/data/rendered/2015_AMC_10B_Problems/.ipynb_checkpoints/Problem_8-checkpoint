@@ -1,0 +1,19 @@
+<div class="problem">
+ <p>
+  The letter F shown below is rotated
+  <span class="latex-container">
+   90^\circ
+  </span>
+  clockwise around the origin, then reflected in the
+  <span class="latex-container">
+   y
+  </span>
+  -axis, and then rotated a half turn around the origin. What is the final image?
+ </p>
+ <p>
+  <img class="latexcenter" alt="Foriginal.png" height="119" src="https://wiki-images.artofproblemsolving.com//b/b4/Foriginal.png" width="106"/>
+ </p>
+ <p>
+  <img alt="Fproblem.png" height="301" src="https://wiki-images.artofproblemsolving.com//0/09/Fproblem.png" width="542"/>
+ </p>
+</div>

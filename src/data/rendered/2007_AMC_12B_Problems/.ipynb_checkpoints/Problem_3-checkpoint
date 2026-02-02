@@ -1,0 +1,33 @@
+<div class="problem">
+ <p>
+  The point
+  <span class="latex-container">
+   O
+  </span>
+  is the center of the circle circumscribed about triangle
+  <span class="latex-container">
+   ABC
+  </span>
+  , with
+  <span class="latex-container">
+   \angle BOC = 120^{\circ}
+  </span>
+  and
+  <span class="latex-container">
+   \angle AOB = 140^{\circ}
+  </span>
+  , as shown. What is the degree measure of
+  <span class="latex-container">
+   \angle ABC
+  </span>
+  ?
+ </p>
+ <p>
+  <img class="latexcenter" alt="2007 12B AMC-3.png" height="297" src="https://wiki-images.artofproblemsolving.com//8/8a/2007_12B_AMC-3.png" width="292"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \mathrm {(A)} 35 \qquad \mathrm {(B)} 40 \qquad \mathrm {(C)} 45 \qquad \mathrm {(D)} 50 \qquad  \mathrm {(E)} 60
+  </span>
+ </p>
+</div>

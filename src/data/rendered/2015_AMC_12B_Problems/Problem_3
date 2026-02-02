@@ -1,0 +1,10 @@
+<div class="problem">
+ <p>
+  Isaac has written down one integer two times and another integer three times. The sum of the five numbers is 100, and one of the numbers is 28. What is the other number?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext>  </mtext><mn>8</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext>  </mtext><mn>11</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext>  </mtext><mn>14</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext>  </mtext><mn>15</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(E)</mtext><mtext>  </mtext><mn>18</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)}\; 8 \qquad\textbf{(B)}\; 11 \qquad\textbf{(C)}\; 14 \qquad\textbf{(D)}\; 15 \qquad\textbf{(E)}\; 18
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">11</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">14</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">15</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">18</span></span></span></span></span>
+ </p>
+</div>

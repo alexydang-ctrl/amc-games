@@ -1,0 +1,17 @@
+<div class="problem">
+ <p>
+  The vertices of a
+  <span class="latex-container">
+   3-4-5
+  </span>
+  right triangle are the centers of three mutually externally tangent circles, as shown. What is the sum of the areas of the three circles?
+ </p>
+ <p>
+  <img class="latexcenter" alt="Original 2006 12A 13.png" height="310" src="https://wiki-images.artofproblemsolving.com//1/18/Original_2006_12A_13.png" width="477"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \mathrm{(A) \ } 12\pi\qquad \mathrm{(B) \ } \frac{25\pi}{2}\qquad \mathrm{(C) \ } 13\pi\qquad \mathrm{(D) \ } \frac{27\pi}{2}\qquad\mathrm{(E) \ }  14\pi
+  </span>
+ </p>
+</div>

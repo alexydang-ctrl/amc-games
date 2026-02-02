@@ -1,0 +1,17 @@
+<div class="problem">
+ <p>
+  For how many integer values of
+  <span class="latex-container">
+   x
+  </span>
+  is
+  <span class="latex-container">
+   |2x| \leq 7 \pi
+  </span>
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A) } 16 \qquad\textbf{(B) } 17 \qquad\textbf{(C) } 19 \qquad\textbf{(D) } 20 \qquad\textbf{(E) } 21
+  </span>
+ </p>
+</div>

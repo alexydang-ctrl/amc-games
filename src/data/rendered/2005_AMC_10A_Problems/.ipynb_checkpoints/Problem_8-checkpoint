@@ -1,0 +1,33 @@
+<div class="problem">
+    <p>
+     In the figure, the length of side
+     <span class="latex-container">
+      AB
+     </span>
+     of square
+     <span class="latex-container">
+      ABCD
+     </span>
+     is
+     <span class="latex-container">
+      \sqrt{50}
+     </span>
+     and
+     <span class="latex-container">
+      BE=1
+     </span>
+     . What is the area of the inner square
+     <span class="latex-container">
+      EFGH
+     </span>
+     ?
+    </p>
+    <p>
+     <img class="latexcenter" alt="AMC102005Aq.png" height="205" src="https://wiki-images.artofproblemsolving.com//5/5f/AMC102005Aq.png" width="229"/>
+    </p>
+    <p>
+     <span class="latex-container">
+      \textbf{(A)}\ 25\qquad\textbf{(B)}\ 32\qquad\textbf{(C)}\ 36\qquad\textbf{(D)}\ 40\qquad\textbf{(E)}\ 42
+     </span>
+    </p>
+   </div>

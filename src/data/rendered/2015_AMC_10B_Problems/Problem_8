@@ -1,0 +1,19 @@
+<div class="problem">
+ <p>
+  The letter F shown below is rotated
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">
+   90^\circ
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6741em;"></span><span class="mord">9</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span></span>
+  clockwise around the origin, then reflected in the
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">
+   y
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span></span>
+  -axis, and then rotated a half turn around the origin. What is the final image?
+ </p>
+ <p>
+  <img class="latexcenter" alt="Foriginal.png" height="119" src="https://wiki-images.artofproblemsolving.com//b/b4/Foriginal.png" width="106">
+ </p>
+ <p>
+  <img alt="Fproblem.png" height="301" src="https://wiki-images.artofproblemsolving.com//0/09/Fproblem.png" width="542">
+ </p>
+</div>

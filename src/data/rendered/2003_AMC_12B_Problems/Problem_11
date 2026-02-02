@@ -1,0 +1,11 @@
+<div class="problem">
+ <p>
+  Cassandra sets her watch to the correct time at noon. At the actual time of 1:00 PM, she notices that her watch reads 12:57 and 36 seconds. Assuming that her watch loses time at a constant rate, what will be the actual time when her
+watch first reads 10:00 PM?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) 10:22 PM and 24 seconds</mtext><mspace width="2em"></mspace><mtext>(B) 10:24 PM</mtext><mspace width="2em"></mspace><mtext>(C) 10:25 PM</mtext><mspace width="2em"></mspace><mtext>(D) 10:27 PM</mtext><mspace width="2em"></mspace><mtext>(E) 10:30 PM</mtext></mrow><annotation encoding="application/x-tex">
+   \text {(A) 10:22 PM and 24 seconds}  \qquad \text {(B) 10:24 PM} \qquad \text {(C) 10:25 PM}  \qquad \text {(D) 10:27 PM}  \qquad \text {(E) 10:30 PM}
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A) 10:22 PM and 24 seconds</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B) 10:24 PM</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C) 10:25 PM</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D) 10:27 PM</span></span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E) 10:30 PM</span></span></span></span></span></span>
+ </p>
+</div>

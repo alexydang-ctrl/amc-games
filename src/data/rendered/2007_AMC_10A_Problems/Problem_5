@@ -1,0 +1,18 @@
+<div class="problem">
+ <p>
+  The school store sells 7 pencils and 8 notebooks for
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">$</mi><mn>4.15</mn></mrow><annotation encoding="application/x-tex">
+   \$ 4.15
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">$4.15</span></span></span></span></span>
+  . It also sells 5 pencils and 3 notebooks for
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">$</mi><mn>1.77</mn></mrow><annotation encoding="application/x-tex">
+   \$ 1.77
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">$1.77</span></span></span></span></span>
+  . How much do 16 pencils and 10 notebooks cost?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A)</mtext><mi mathvariant="normal">$</mi><mn>1.76</mn><mspace width="2em"></mspace><mtext>(B)</mtext><mi mathvariant="normal">$</mi><mn>5.84</mn><mspace width="2em"></mspace><mtext>(C)</mtext><mi mathvariant="normal">$</mi><mn>6.00</mn><mspace width="2em"></mspace><mtext>(D)</mtext><mi mathvariant="normal">$</mi><mn>6.16</mn><mspace width="2em"></mspace><mtext>(E)</mtext><mi mathvariant="normal">$</mi><mn>6.32</mn></mrow><annotation encoding="application/x-tex">
+   \text{(A)}\$ 1.76 \qquad \text{(B)}\$ 5.84 \qquad \text{(C)}\$ 6.00 \qquad \text{(D)}\$ 6.16 \qquad \text{(E)}\$ 6.32
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A)</span></span><span class="mord">$1.76</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B)</span></span><span class="mord">$5.84</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C)</span></span><span class="mord">$6.00</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D)</span></span><span class="mord">$6.16</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E)</span></span><span class="mord">$6.32</span></span></span></span></span>
+ </p>
+</div>

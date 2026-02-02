@@ -1,0 +1,10 @@
+<div class="problem">
+ <p>
+  A football game was played between two teams, the Cougars and the Panthers.  The two teams scored a total of 34 points, and the Cougars won by a margin of 14 points.  How many points did the Panthers score?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) </mtext><mn>10</mn><mspace width="2em"></mspace><mtext>(B) </mtext><mn>14</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>17</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>20</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>24</mn></mrow><annotation encoding="application/x-tex">
+   \text {(A) } 10 \qquad \text {(B) } 14 \qquad \text {(C) } 17 \qquad \text {(D) } 20 \qquad \text {(E) } 24
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A) </span></span><span class="mord">10</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B) </span></span><span class="mord">14</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C) </span></span><span class="mord">17</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D) </span></span><span class="mord">20</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E) </span></span><span class="mord">24</span></span></span></span></span>
+ </p>
+</div>

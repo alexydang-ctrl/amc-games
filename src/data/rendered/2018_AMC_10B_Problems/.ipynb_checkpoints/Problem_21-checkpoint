@@ -1,0 +1,38 @@
+<div class="problem">
+ <p>
+  Mary chose an even
+  <span class="latex-container">
+   4
+  </span>
+  -digit number
+  <span class="latex-container">
+   n
+  </span>
+  . She wrote down all the divisors of
+  <span class="latex-container">
+   n
+  </span>
+  in increasing order from left to right:
+  <span class="latex-container">
+   1,2,\ldots,\dfrac{n}{2},n
+  </span>
+  . At some moment Mary wrote
+  <span class="latex-container">
+   323
+  </span>
+  as a divisor of
+  <span class="latex-container">
+   n
+  </span>
+  . What is the smallest possible value of the next divisor written to the right of
+  <span class="latex-container">
+   323
+  </span>
+  ?
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A) } 324 \qquad \textbf{(B) } 330 \qquad \textbf{(C) } 340 \qquad \textbf{(D) } 361 \qquad \textbf{(E) } 646
+  </span>
+ </p>
+</div>

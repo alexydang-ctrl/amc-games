@@ -1,0 +1,13 @@
+<div class="problem">
+ <p>
+  How many even three-digit integers have the property that their digits, all read from left to right, are in strictly increasing order?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>(A) </mtext><mn>21</mn><mspace width="2em"></mspace><mtext>(B) </mtext><mn>34</mn><mspace width="2em"></mspace><mtext>(C) </mtext><mn>51</mn><mspace width="2em"></mspace><mtext>(D) </mtext><mn>72</mn><mspace width="2em"></mspace><mtext>(E) </mtext><mn>150</mn></mrow><annotation encoding="application/x-tex">
+   \text {(A) } 21 \qquad \text {(B) } 34 \qquad \text {(C) } 51 \qquad \text {(D) } 72 \qquad \text {(E) } 150
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">(A) </span></span><span class="mord">21</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(B) </span></span><span class="mord">34</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(C) </span></span><span class="mord">51</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(D) </span></span><span class="mord">72</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord">(E) </span></span><span class="mord">150</span></span></span></span></span>
+ </p>
+ <p>
+  <br>
+ </p>
+</div>

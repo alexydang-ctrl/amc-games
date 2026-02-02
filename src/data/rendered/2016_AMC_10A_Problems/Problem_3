@@ -1,0 +1,20 @@
+<div class="problem">
+ <p>
+  For every dollar Ben spent on bagels, David spent
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn></mrow><annotation encoding="application/x-tex">
+   25
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">25</span></span></span></span></span>
+  cents less. Ben paid
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 7: 
+   \$$̲12.50
+  " style="color:#cc0000">
+   \$$12.50
+  </span></span>
+  more than David. How much did they spend in the bagel store together?
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex-error" title="ParseError: KaTeX parse error: Can&#x27;t use function &#x27;$&#x27; in math mode at position 21: …textbf{(A)}\ \$$̲37.50 \qquad\te…" style="color:#cc0000">
+   \textbf{(A)}\ \$$37.50 \qquad\textbf{(B)}\ \$$50.00\qquad\textbf{(C)}\ \$$87.50\qquad\textbf{(D)}\ \$$90.00\qquad\textbf{(E)}\ \$$92.50
+  </span></span>
+ </p>
+</div>

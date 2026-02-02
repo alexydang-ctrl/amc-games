@@ -1,0 +1,13 @@
+<div class="problem">
+ <p>
+  A circle of radius 5 is inscribed in a rectangle as shown.  The ratio of the length of the rectangle to its width is 2:1. What is the area of the rectangle?
+ </p>
+ <p>
+  <img alt="[asy] draw((0,0)--(0,10)--(20,10)--(20,0)--cycle);  draw(circle((10,5),5));[/asy]" class="latexcenter" height="128" src="//latex.artofproblemsolving.com/1/c/1/1c19b6dc0eb24a92fe2b043bf705f662d97486a2.png" width="252">
+ </p>
+ <p>
+  <span class="latex-container"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="bold">(A)</mtext><mtext> </mtext><mn>50</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(B)</mtext><mtext> </mtext><mn>100</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(C)</mtext><mtext> </mtext><mn>125</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(D)</mtext><mtext> </mtext><mn>150</mn><mspace width="2em"></mspace><mtext mathvariant="bold">(E)</mtext><mtext> </mtext><mn>200</mn></mrow><annotation encoding="application/x-tex">
+   \textbf{(A)}\ 50\qquad\textbf{(B)}\ 100\qquad\textbf{(C)}\  125\qquad\textbf{(D)}\ 150\qquad\textbf{(E)}\ 200
+  </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord textbf">(A)</span></span><span class="mspace"> </span><span class="mord">50</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(B)</span></span><span class="mspace"> </span><span class="mord">100</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(C)</span></span><span class="mspace"> </span><span class="mord">125</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(D)</span></span><span class="mspace"> </span><span class="mord">150</span><span class="mspace" style="margin-right:2em;"></span><span class="mord text"><span class="mord textbf">(E)</span></span><span class="mspace"> </span><span class="mord">200</span></span></span></span></span>
+ </p>
+</div>

@@ -1,0 +1,17 @@
+<div class="problem">
+ <p>
+  All of the rectangles in the figure below, which is drawn to scale, are similar to the enclosing rectangle. Each number represents the area of the rectangle. What is length
+  <span class="latex-container">
+   AB
+  </span>
+  ?
+ </p>
+ <p>
+  <img class="latexcenter" alt="Screenshot 2024-11-08 2.08.49 PM.png" height="372" src="https://wiki-images.artofproblemsolving.com//c/c3/Screenshot_2024-11-08_2.08.49_PM.png" width="563"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A) }4+4\sqrt5\qquad\textbf{(B) }10\sqrt2\qquad\textbf{(C) }5+5\sqrt5\qquad\textbf{(D) }10\sqrt[4]{8}\qquad\textbf{(E) }20
+  </span>
+ </p>
+</div>

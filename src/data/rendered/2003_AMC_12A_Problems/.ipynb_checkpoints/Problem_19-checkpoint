@@ -1,0 +1,35 @@
+<div class="problem">
+ <p>
+  A parabola with equation
+  <span class="latex-container">
+   y=ax^2+bx+c
+  </span>
+  is reflected about the
+  <span class="latex-container">
+   x
+  </span>
+  -axis. The parabola and its reflection are translated horizontally five units in opposite directions to become the graphs of
+  <span class="latex-container">
+   y=f(x)
+  </span>
+  and
+  <span class="latex-container">
+   y=g(x)
+  </span>
+  , respectively. Which of the following describes the graph of
+  <span class="latex-container">
+   y=(f+g)(x)?
+  </span>
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A)}\ \text{a parabola tangent to the }x\text{-axis}
+  </span>
+  <span class="latex-container">
+   \textbf{(B)}\ \text{a parabola not tangent to the }x\text{-axis}\qquad\textbf{(C)}\ \text{a horizontal line}
+  </span>
+  <span class="latex-container">
+   \textbf{(D)}\ \text{a non-horizontal line}\qquad\textbf{(E)}\ \text{the graph of a cubic function}
+  </span>
+ </p>
+</div>

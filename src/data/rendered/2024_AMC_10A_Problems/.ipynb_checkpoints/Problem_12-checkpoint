@@ -1,0 +1,31 @@
+<div class="problem">
+ <p>
+  Zelda played the
+  <i>
+   Adventures of Math
+  </i>
+  game on August 1 and scored
+  <span class="latex-container">
+   1700
+  </span>
+  points. She continued to play daily over the next
+  <span class="latex-container">
+   5
+  </span>
+  days. The bar chart below shows the daily change in her score compared to the day before. (For example, Zelda's score on August 2 was
+  <span class="latex-container">
+   1700 + 80 = 1780
+  </span>
+  points.) What was Zelda's average score in points over the
+  <span class="latex-container">
+   6
+  </span>
+  days?
+  <img class="latexcenter" alt="Screenshot 2024-11-08 1.51.51 PM.png" height="237" src="https://wiki-images.artofproblemsolving.com//e/e6/Screenshot_2024-11-08_1.51.51_PM.png" width="560"/>
+ </p>
+ <p>
+  <span class="latex-container">
+   \textbf{(A)} 1700\qquad\textbf{(B)} 1702\qquad\textbf{(C)} 1703\qquad\textbf{(D)}1713\qquad\textbf{(E)} 1715
+  </span>
+ </p>
+</div>
